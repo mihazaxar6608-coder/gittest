@@ -1,3 +1,9 @@
 body {
     background-color: rgb(30, 138, 233);
 }
+p {
+    color: brown;
+}
+h2 {
+    font-size: 50px;
+}
